@@ -10,14 +10,14 @@
 
         <h1 onclick="Epao ()">ÉPA</h1>
 
-        <nav onclick="Espera ()">
-            <a href="#" class="nome">Gustavo</a>
-            <a href="#" class="nome" onclick="Mal ()">Giovana</a>
-            <a href="#" class="nome">Gabi</a>
-            <a href="#" class="nome">Klara</a>
-            <a href="#" class="nome">Diego</a>
-            <a href="#" class="nome">Murilo</a>
-            <a href="#" class="nome">Any</a>
+        <nav>
+            <a href="#" class="nome" onclick="Espera ('Gustavo')">Gustavo</a>
+            <a href="#" class="nome" onclick="EsperaMas ()">Giovana</a>
+            <a href="#" class="nome" onclick="Espera ('Gabi')">Gabi</a>
+            <a href="#" class="nome" onclick="Espera ('Klara')">Klara</a>
+            <a href="#" class="nome" onclick="Espera ('Diego')">Diego</a>
+            <a href="#" class="nome" onclick="Espera ('Murilo')">Murilo</a>
+            <a href="#" class="nome" onclick="Espera ('Any')">Any</a>
         </nav>
 
     </header>
@@ -180,30 +180,35 @@ They play Roblox, Dead by Daylight, Among Us, Free Fire and Minecraft. They used
             color: transparent;
         }
     </style>
-
+    
     <script>
-        function Clica (){
-            window.alert("Not now lol");
+        function Espera (valor){
+            if(valor === 'Gabi'){
+                window.alert("A página ainda não está pronta. Porque você quer ver a Gabizinha?")
+            }
+            else if(valor === 'Murilo'){
+                window.alert("A página ainda não está pronta. Porque você quer ver o Murilinh_0?")
+            }
+            else if(valor === 'Klara'){
+                window.alert("A página ainda não está pronta. Porque você quer ver a Klaroca?")
+            }
+            else if(valor === 'Gustavo'){
+                window.alert("A página ainda não está pronta. Porque você quer ver o Guga?")
+            }
+            else if(valor === 'Diego'){
+                window.alert("A página ainda não está pronta. Porque você quer ver o Dieguin?")
+            }
+            else if(valor === 'Any'){
+                window.alert("A página ainda não está pronta. Está é a Any, você quer ver ela?")
+            }
+            else{
+                window.alert("A página ainda não está pronta.")
+            }
+        }
+        function EsperaMas (){
+            window.alert("A página ainda não está pronta. Essa não é a do mal, é a Gio.")
         }
 
-        function Espera (){
-            window.alert("Not finished yet");
-        }
-
-        function Epao () {
-            window.alert("É pão. 🍞");
-        }
-        function Mal (){
-            window.alert("Not finished yet, and she's not the evil one.");
-        }
-        function Her (){
-            document.write('<h1>I know you saw the H̴̛e̷̽r̸͝  one, shes not the real one.</h1> <button onclick="Her ()">B̶̓͝a̷̍̈́c̸͝k̶̽͝</button>');
-
-        }
-
-        function voltar() {
-        document.body.innerHTML = telaOriginal;
-    }
     </script>
 
 </body>
